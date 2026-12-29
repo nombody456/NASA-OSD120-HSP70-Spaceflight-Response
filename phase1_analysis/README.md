@@ -15,7 +15,7 @@ By isolating primary responder genes in the HSP70 network across three separate 
 * **Endoplasmic Reticulum (`AT5G42020`)**: $p = 0.209179$ | **+31.64% Upregulation**
 * **Mitochondria Battery (`AT5G09590`)**: $p = 0.889134$ | **+4.18% Baseline Stability**
 
-![Compartmental Response of Root HSP70 Network](hsp_blunting_analysis.png)
+![Compartmental Response of Root HSP70 Network](hsp70_analysis.png)
 
 **Phase 1 Conclusion:** The positive fold changes in the Cytoplasm (+82.41%) and Rough ER (+31.64%) align with my initial hypothesis that microgravity triggers targeted protein-folding chaperone upregulation, while the Mitochondria (+4.18%) remains stable to preserve vital ATP energy production. However, because all p-values exceed $\alpha = 0.05$, we fail to reject the null hypothesis—reflecting high biological variability across small spaceflight sample sizes rather than a statistically guaranteed systemic panic.
 
